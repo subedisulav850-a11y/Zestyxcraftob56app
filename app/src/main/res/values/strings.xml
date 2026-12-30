@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Zesty Craft</string>
+    <string name="splash_tag">forged in the storm</string>
+    <string name="uid_hint">UID / Guest ID</string>
+    <string name="pw_hint">Password (optional for guest)</string>
+    <string name="map_hint">Map ID (e.g. 03421)</string>
+    <string name="ids_hint">IDs list (comma or newline)</string>
+    <string name="start">START ENGINE</string>
+    <string name="stop">STOP</string>
+    <string name="upload_ids">SAVE / UPLOAD IDs</string>
+    <string name="float_label">Floating panel</string>
+    <string name="bg_label">Background run</string>
+    <string name="like_label">Auto like</string>
+</resources>
